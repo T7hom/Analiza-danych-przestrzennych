@@ -5,7 +5,7 @@
 
 **Autor:** Tomasz Broda
 **Data wykonania:** 24 października – 21 listopada 2026 r.
-**Środowisko:** Python 3.12 (wirtualne środowisko `.lab-geo`)
+**Środowisko:** Python 3.12 (wirtualne środowisko `.venv`)
 **Wykorzystane biblioteki:** GeoPandas 1.2.0, Shapely 2.2.0, Rasterio 1.5.2 (GDAL 3.12.2), NumPy, Pandas, Matplotlib, Folium, Mapclassify, Pyproj
 **Obszar i dane:** Pomiary jakości powietrza (pył zawieszony PM2.5) z czujników naziemnych, granice 29 dzielnic Opola, lokalizacje szkół podstawowych oraz scena satelitarna Sentinel-2 L2A z 6 października 2026 r. (pasma B04 – Red i B08 – NIR)
 
@@ -31,7 +31,7 @@ $$\text{Dane przestrzenne} = \text{Tabela danych} + \text{Geometria} + \text{Uk�
 
 ## 2. Krok 0: Przygotowanie środowiska i weryfikacja bibliotek
 
-W katalogu roboczym `lab2/` utworzono dedykowane środowisko wirtualne Pythona (`.lab-geo`) oraz zainstalowano wymagane biblioteki geoinformatyczne.
+W katalogu roboczym `lab2/` utworzono dedykowane środowisko wirtualne Pythona (`.venv`) oraz zainstalowano wymagane biblioteki geoinformatyczne.
 
 W notatniku `lab_geopandas.ipynb` zweryfikowano poprawność instalacji oraz wersje kluczowych pakietów:
 

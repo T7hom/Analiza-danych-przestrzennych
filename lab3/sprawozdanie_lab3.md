@@ -2,7 +2,7 @@
 
 **Autor:** Tomasz Broda  
 **Data wykonania:** 21 listopada 2026 r.  
-**Środowisko:** Python 3.12 (wirtualne środowisko `lab3/simple_cars_detector/venv`)  
+**Środowisko:** Python 3.12 (wirtualne środowisko `lab3/simple_cars_detector/.venv`)  
 **Wykorzystane biblioteki:** Streamlit, Ultralytics (`yolo11n-obb.pt`), Rasterio (`MemoryFile`), Plotly, Pandas, NumPy, Pillow  
 **Obszar i dane:** Ortofotomapa fragmentu centrum Opola (`data/centrum_10cm.tif`, rozdzielczość `0,10 m/px`, układ `EPSG:2180`)
 
