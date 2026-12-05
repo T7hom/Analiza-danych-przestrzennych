@@ -408,7 +408,7 @@ _Rysunek 1. Warstwy `pm25 — districts` oraz `pm25 — sensors` z pliku GeoPack
 
 Zrealizowany etap wektorowy podsumowuje kanoniczny przepływ pracy (_data processing pipeline_) w bibliotece **GeoPandas**:
 
-$$\text{read\_csv} \longrightarrow \text{czyszczenie danych} \longrightarrow \text{GeoDataFrame} \longrightarrow \text{to\_crs (EPSG:2180)} \longrightarrow \text{read\_file} \longrightarrow \text{sjoin / buffer} \longrightarrow \text{to\_file (GPKG)}$$
+`read_csv` $\longrightarrow$ czyszczenie danych $\longrightarrow$ `GeoDataFrame` $\longrightarrow$ `to_crs (EPSG:2180)` $\longrightarrow$ `read_file` $\longrightarrow$ `sjoin / buffer` $\longrightarrow$ `to_file (GPKG)`
 
 ---
 
